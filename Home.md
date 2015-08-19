@@ -1,1 +1,1 @@
-Welcome to the battleship ![[images/cardsBoard.png]]()!
+Welcome to the battleship ![](https://github.com/musfiqueanwar/battleship/wiki/master/images/professortocat.png)
