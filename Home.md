@@ -1,1 +1,1 @@
-Welcome to the battleship wiki!
+Welcome to the battleship ![](images/cardsBoard.png)!
